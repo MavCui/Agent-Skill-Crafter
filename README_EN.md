@@ -1,103 +1,127 @@
-# Skill Crafter
+<div align="center">
 
-[中文版](./README.md) | English
+# Agent Skill Crafter
 
-> A strategic builder for high-quality agent skills.
+### Turn agent skills from prompt bundles into reusable capability architecture
 
-Built around Google's official Agent Skill methodology and the five core design patterns, `Skill Crafter` does more than help you write a `SKILL.md`. It helps you design the **role, structure, interaction model, gating logic, and reuse strategy** of a skill from the start.
+<p>
+  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ZhanlinCui/Agent-Skill-Crafter?style=social"></a>
+  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/blob/main/README.md"><img alt="Chinese README" src="https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-black"></a>
+  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/blob/main/SKILL.md"><img alt="Skill File" src="https://img.shields.io/badge/SKILL-Core-blue"></a>
+  <img alt="Methodology" src="https://img.shields.io/badge/Methodology-Google%20Agent%20Skill%20Patterns-111111">
+</p>
 
-This repository is not about prompt decoration. It is about Skill Engineering:
+<p>
+  <a href="#why-it-matters">Why</a> ·
+  <a href="#core-patterns">Patterns</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="./README.md">中文版</a>
+</p>
 
-- patterns over prompt sprawl
-- structure over improvisation
-- reusable systems over one-off instructions
+</div>
 
----
+> `Agent Skill Crafter` is a builder for agent designers, AI product teams, and advanced prompt engineers who want to build better skills with stronger structure.  
+> It is organized around Google's official Agent Skill design direction, but its real goal is not to help you "fill out a `SKILL.md`". Its goal is to help you design the **role, structure, workflow, gating logic, and reuse model** of a skill correctly.
 
-## Why This Exists
+## Optional Showcase
 
-Most skills still stop at two shallow goals:
+> Optional: Place a landing-page image, product preview, architecture diagram, or repo banner here.
 
-1. get the format right
-2. add more instructions
+## Demo
+
+> Optional: Add a YouTube, Loom, Bilibili, or product demo link here.
+
+## Why It Matters
+
+Most agent skills still stop at two shallow layers:
+
+1. getting the YAML/frontmatter right
+2. adding more instructions
 
 That is not enough.
 
-What actually determines the quality ceiling of a skill is:
+The real quality ceiling of a skill depends on whether it:
 
-- whether the problem is defined clearly
-- whether the right design pattern is chosen
-- whether generation, review, clarification, and execution are separated properly
-- whether the skill can produce stable outcomes under real task complexity
+- defines the problem clearly
+- chooses the right design pattern
+- separates generation, review, clarification, and execution
+- stays structurally stable under real task complexity
+- can be reused by a team instead of consumed once
 
-`Skill Crafter` turns that into a practical system.
+`Agent Skill Crafter` is built for that layer.
 
----
+## What It Is
 
-## Positioning
+This repository is not a generic template pack. It is a practical framework for building agent skills with more rigor. It helps you:
 
-`Skill Crafter` is built for AI builders, agent designers, and automation architects who need to:
+- create a high-quality skill from scratch
+- refactor a skill that became noisy, long, or unstable
+- establish a team-level skill design SOP
+- upgrade ad-hoc prompts into maintainable capability modules
 
-- create a new skill from scratch
-- refactor an existing skill that became noisy or fragile
-- establish a consistent internal skill design SOP
-- turn ad-hoc prompts into maintainable capability modules
+If a typical skill only makes the model "able to do something," `Agent Skill Crafter` is designed to make that capability:
 
-If a typical skill only makes the model "able to do something," `Skill Crafter` aims to make that capability:
+- more stable
+- more controllable
+- easier to extend
+- better suited for long-term reuse
 
-- stable
-- controllable
-- extensible
-- reusable at team scale
+## Core Patterns
 
----
+The foundation of this repository comes from Google's five recommended Agent Skill design patterns, organized here into a practical construction language:
 
-## The Method
-
-This repository operationalizes Google's five official Agent Skill design patterns into a reusable framework:
-
-| Pattern | Solves | Best For |
+| Pattern | What It Solves | Best For |
 |---|---|---|
-| `Tool Wrapper` | Teaches the agent a tool, framework, or internal convention on demand | framework experts, internal standards, domain wrappers |
+| `Tool Wrapper` | Teaches the agent a tool, framework, or internal convention on demand | framework experts, internal standards, focused domain wrappers |
 | `Generator` | Makes outputs consistent and predictable | PRDs, reports, proposals, templated documents |
-| `Reviewer` | Separates evaluation logic from execution logic | code review, content audit, security review |
-| `Inversion` | Forces understanding before action | discovery, planning, architecture discussions |
-| `Pipeline` | Makes multi-step work explicit and gated | staged generation, implementation workflows |
+| `Reviewer` | Separates evaluation logic from execution logic | code review, content review, security review |
+| `Inversion` | Forces understanding before action | clarification, planning, architecture design |
+| `Pipeline` | Makes complex work explicit, gated, and sequential | staged delivery, complex implementation workflows |
 
-These patterns are not presented as theory. They are used here as a design language.
+These patterns are not presented as theory. They are the structural spine of the skill.
 
----
+## Why It Wins
 
-## Differentiators
+Compared with common README-or-template-style skill repositories, `Agent Skill Crafter` stands out in five ways:
 
-Compared with typical skill template repositories, `Skill Crafter` stands out in five ways:
+### 1. Methodology comes before formatting
 
-### 1. Methodology first
+It solves how a skill should be designed before worrying about cosmetic structure.
 
-It solves skill design before documentation cosmetics.
+### 2. It is grounded in official pattern thinking
 
-### 2. Based on official pattern thinking
+This is not a loose collection of personal prompt tricks. It is shaped around Google's official Agent Skill pattern model.
 
-It is not a loose collection of personal prompt habits. It is structured around Google's official Agent Skill pattern model.
+### 3. It separates workflow from detail payload
 
-### 3. Logic separated from detail
+`SKILL.md` keeps the core decision logic, while detailed rules move into `references/`. That keeps context lean and maintenance practical.
 
-Core workflow stays in `SKILL.md`; detailed rules live in `references/`. This keeps context lean and maintenance practical.
+### 4. It scales from individual use to team reuse
 
-### 4. Ready for production reuse
+It works for solo builders, but it becomes much more valuable when used as a shared design language for teams.
 
-It works for solo builders, but its real value appears at team level, where consistency and longevity matter.
+### 5. It upgrades prompt writing into skill engineering
 
-### 5. Beyond prompt writing
+Most people are still refining prompts. `Agent Skill Crafter` is already operating at the capability-system layer.
 
-Most people are still writing prompts. This repository is already designing capability systems.
+## Tech Stack
 
----
+This repository is not a traditional software application, but it still has a clear technical composition:
+
+| Layer | Stack |
+|---|---|
+| Methodology | Google Agent Skill design patterns |
+| Core Format | Markdown + YAML frontmatter |
+| Skill Runtime | Codex-compatible skill structure |
+| Knowledge Layer | `references/` progressive disclosure |
+| Output Design | Structured workflows, templates, checklists |
+| Delivery Surface | GitHub repository homepage + reusable skill assets |
 
 ## Repository Structure
 
 ```text
-skill-crafter/
+Agent-Skill-Crafter/
 ├── SKILL.md
 ├── README.md
 ├── README_EN.md
@@ -108,91 +132,126 @@ skill-crafter/
     └── checklist-examples.md
 ```
 
-### What Each File Does
+### Key Files
 
 - `SKILL.md`
-  The main skill definition, including positioning, the five-pattern framework, refactoring guidance, and the build workflow.
+  The core skill definition with the design patterns, refactoring guide, and build workflow.
 - `references/pattern-selection.md`
-  A selection guide for choosing the right pattern for a given use case.
+  Helps determine which pattern fits a given task.
 - `references/workflows.md`
-  Workflow references for Pipeline, Inversion, Reviewer, and Generator structures.
+  Provides structural guidance for Pipeline, Inversion, Reviewer, and Generator flows.
 - `references/output-patterns.md`
-  Output templates for generator-style skills.
+  Contains reusable output templates for generator-style skills.
 - `references/checklist-examples.md`
-  Review checklist examples for reviewer-style skills.
+  Contains checklist examples for reviewer-style skills.
 
----
+## Who This Is For
+
+- individual builders who want to systematize agent skill design
+- product and engineering teams that want consistent AI collaboration standards
+- AI builders who want to turn prompt know-how into reusable assets
+- architects designing multi-step agent workflows
 
 ## Typical Use Cases
 
-- "Create a new skill for me"
+- "Help me create a new skill"
 - "This skill is too long. How should I split it?"
 - "Why is this skill producing unstable output?"
-- "Should this be a Generator or a Pipeline?"
-- "Help me refactor this skill into something maintainable"
-- "I want a standardized skill design SOP for my team"
+- "Should I use Generator or Pipeline?"
+- "Help me refactor this skill into something maintainable for a team"
+- "I want a standardized skill design SOP for my organization"
 
----
+## Quick Start
+
+### 1. Define the goal
+
+Start with:
+
+- what problem the skill solves
+- how a user will trigger it
+- what output it should produce
+
+### 2. Choose the right pattern
+
+Select the structure that matches the task:
+
+- ambiguous request that needs clarification: `Inversion`
+- fixed output shape that needs consistency: `Generator`
+- quality review or scoring: `Reviewer`
+- complex task that must run in stages: `Pipeline`
+- tool or convention packaging: `Tool Wrapper`
+
+### 3. Write the minimum core workflow
+
+Keep `SKILL.md` focused on the parts that actually drive behavior:
+
+- trigger description
+- core workflow
+- phases or gates
+- when to load which reference file
+
+### 4. Move detail into `references/`
+
+Do not overstuff the main file. Move long rules, templates, checklists, and supporting detail into reference files.
 
 ## Operating Flow
 
-The working path is deliberately simple:
+The recommended path is:
 
-1. define the scenario, triggers, and expected output
-2. choose the right design pattern
-3. write the minimum viable core workflow in `SKILL.md`
-4. move detailed rules into `references/`
-5. add gating, phases, review, or templates where needed
-6. validate the skill against a practical checklist
+1. define the scenario, triggers, and desired output
+2. choose the right skill pattern
+3. write the smallest useful `SKILL.md`
+4. add rules and templates in `references/`
+5. add gates, phases, or review layers for complex work
+6. validate whether the skill is actually reusable
 
 The goal is not to write more. The goal is to structure better.
 
----
+## For Teams
 
-## Team Value
-
-For teams building serious agent systems, this repository can function as a:
+If you are building shared agent capability inside a team, this repository can act as a:
 
 - skill design playbook
 - skill review baseline
 - prompt-to-skill refactoring guide
 - capability standardization layer
 
-Its value is not limited to generating a skill. It helps teams align on what a good skill actually is.
+Its value is not limited to generating a skill. It helps teams align on what a high-quality skill actually looks like.
 
----
+## Roadmap
 
-## Strategic View
+- [ ] Add more real skill case studies
+- [ ] Add before/after refactoring examples
+- [ ] Add more productized `agents/openai.yaml` practices
+- [ ] Add more reusable templates and review standards
 
-In the agent era, the scarce asset is not another template. It is:
+## FAQ
 
-- reusable capability structure
-- transferable design discipline
-- the ability to turn complex work into executable flows
+<details>
+<summary>Is this an official Google project?</summary>
 
-`Skill Crafter` is built for that layer.
+No. This repository is informed by and organized around Google's official Agent Skill design direction, but it is not an official Google product or endorsement.
 
-It represents a more advanced way to build skills:
-from prompt composition to agent capability architecture.
+</details>
 
----
+<details>
+<summary>Is this mainly a template repo or a methodology repo?</summary>
 
-## Notes
+More accurately, it is an executable methodology framework. It is not just a template collection; it is a system for building, refactoring, and standardizing skills.
 
-- This repository is implemented from and organized around Google's official Agent Skill design direction, but it is not an official Google product.
-- The current version stays intentionally lean and focused on structure, methodology, and reuse.
-- If you want to productize it further, the next logical additions are:
-  - `agents/openai.yaml`
-  - richer `assets/` templates
-  - example skill case studies
-  - before/after refactoring examples
+</details>
 
----
+<details>
+<summary>Is it better for individuals or teams?</summary>
 
-## Summary
+Both, but the leverage is higher for teams. Individuals can build better skills faster, while teams can use it as a shared design language and operating baseline.
 
-`Skill Crafter` is not a generic skill template.
+</details>
 
-It is a builder that turns Google's official Agent Skill pattern model into a practical, reusable, and extensible engineering method.
+## License
 
-If you want your skills to become durable assets instead of disposable prompts, this is a strong starting point.
+Replace this section with the actual license used by the repository.
+
+## 中文版
+
+中文版主页见 [README.md](./README.md).
