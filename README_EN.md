@@ -5,9 +5,9 @@
 ### Turn agent skills from prompt bundles into reusable capability architecture
 
 <p>
-  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ZhanlinCui/Agent-Skill-Crafter?style=social"></a>
-  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/blob/main/README.md"><img alt="Chinese README" src="https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-black"></a>
-  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/blob/main/SKILL.md"><img alt="Skill File" src="https://img.shields.io/badge/SKILL-Core-blue"></a>
+  <a href="https://github.com/MavCui/Agent-Skill-Crafter/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/MavCui/Agent-Skill-Crafter?style=social"></a>
+  <a href="https://github.com/MavCui/Agent-Skill-Crafter/blob/main/README.md"><img alt="Chinese README" src="https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-black"></a>
+  <a href="https://github.com/MavCui/Agent-Skill-Crafter/blob/main/SKILL.md"><img alt="Skill File" src="https://img.shields.io/badge/SKILL-Core-blue"></a>
   <img alt="Methodology" src="https://img.shields.io/badge/Methodology-Google%20Agent%20Skill%20Patterns-111111">
 </p>
 

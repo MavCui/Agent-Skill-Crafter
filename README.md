@@ -5,9 +5,9 @@
 ### 把 Agent Skill 从提示词拼接，升级为可复用的能力架构
 
 <p>
-  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ZhanlinCui/Agent-Skill-Crafter?style=social"></a>
-  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/blob/main/README_EN.md"><img alt="English README" src="https://img.shields.io/badge/README-English-black"></a>
-  <a href="https://github.com/ZhanlinCui/Agent-Skill-Crafter/blob/main/SKILL.md"><img alt="Skill File" src="https://img.shields.io/badge/SKILL-Core-blue"></a>
+  <a href="https://github.com/MavCui/Agent-Skill-Crafter/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/MavCui/Agent-Skill-Crafter?style=social"></a>
+  <a href="https://github.com/MavCui/Agent-Skill-Crafter/blob/main/README_EN.md"><img alt="English README" src="https://img.shields.io/badge/README-English-black"></a>
+  <a href="https://github.com/MavCui/Agent-Skill-Crafter/blob/main/SKILL.md"><img alt="Skill File" src="https://img.shields.io/badge/SKILL-Core-blue"></a>
   <img alt="Methodology" src="https://img.shields.io/badge/Methodology-Google%20Agent%20Skill%20Patterns-111111">
 </p>
 
