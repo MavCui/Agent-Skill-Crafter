@@ -67,4 +67,6 @@ The skill's instructions are written in Chinese; you can work with it in English
 
 The five patterns come from [5 Agent Skill Design Patterns Every ADK Developer Should Know](https://lavinigam.com/posts/adk-skill-design-patterns/) by Shubham Saboo and Lavi Nigam, shared by Google Cloud. Their [reference code](https://github.com/lavinigam-gcp/build-with-adk/tree/main/adk-skill-design-patterns) is worth reading too. This repository turns the patterns into a working method. It is an independent project, not affiliated with Google.
 
-No license has been chosen for this repository yet.
+## License
+
+Source-available under [PolyForm Noncommercial 1.0.0](LICENSE). Personal, research and educational use is allowed; **commercial use is not**.

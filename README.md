@@ -65,4 +65,6 @@ npx skills add https://github.com/MavCui/Agent-Skill-Crafter
 
 五种模式出自 Shubham Saboo 与 Lavi Nigam 的文章 [5 Agent Skill Design Patterns Every ADK Developer Should Know](https://lavinigam.com/posts/adk-skill-design-patterns/)，由 Google Cloud 发布推广。他们的[示例代码](https://github.com/lavinigam-gcp/build-with-adk/tree/main/adk-skill-design-patterns)也值得一读。本仓库把这些模式整理成一套可以直接使用的方法，是独立项目，与 Google 没有从属关系。
 
-本仓库尚未选择许可证。
+## 许可证
+
+采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可：可用于个人、研究和教育等非商业用途，**禁止商用**。
