@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-cover.webp" alt="Agent Skill Crafter: timber joints about to be assembled" width="100%">
+</p>
+
 <div align="center">
 
 # Agent Skill Crafter
@@ -23,10 +27,6 @@
 
 > `Agent Skill Crafter` is a builder for agent designers, AI product teams, and advanced prompt engineers who want to build better skills with stronger structure.  
 > It is organized around Google's official Agent Skill design direction, but its real goal is not to help you "fill out a `SKILL.md`". Its goal is to help you design the **role, structure, workflow, gating logic, and reuse model** of a skill correctly.
-
-<p align="center">
-  <img src="./assets/google-skills-banner.jpeg" alt="Google Cloud 5 Agent Skill Design Patterns" width="100%">
-</p>
 
 ## Why It Matters
 

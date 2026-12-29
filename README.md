@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-cover-zh.webp" alt="Agent Skill Crafter：即将拼合的榫卯" width="100%">
+</p>
+
 <div align="center">
 
 # Agent Skill Crafter
@@ -23,10 +27,6 @@
 
 > `Agent Skill Crafter` 是一个面向 Agent Builder、AI 产品团队与高级 Prompt Engineer 的 Skill 构建器。  
 > 它基于 Google 官方 Agent Skill 设计思路整理而成，核心目标不是“把 `SKILL.md` 写出来”，而是把 **Skill 的定位、结构、工作流、门控和复用方式** 设计正确。
-
-<p align="center">
-  <img src="./assets/google-skills-banner.jpeg" alt="Google Cloud 5 Agent Skill Design Patterns" width="100%">
-</p>
 
 ## 为什么值得做
 
